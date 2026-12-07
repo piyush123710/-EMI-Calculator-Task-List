@@ -2,6 +2,8 @@
 
 A minimalist, responsive **React + JavaScript (`.jsx`/`.js`)** web application that pairs a validated **Loan EMI Calculator** (with a yearly/monthly amortization schedule) and a **`localStorage`-persisted Task List** with full light and dark mode support.
 
+**Live Demo:** [https://emi-calculator-task-list-ohkt-ebon.vercel.app/](https://emi-calculator-task-list-ohkt-ebon.vercel.app/)
+
 ---
 
 ## Features
