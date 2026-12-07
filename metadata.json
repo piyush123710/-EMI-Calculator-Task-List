@@ -1,0 +1,6 @@
+{
+  "name": "ClearLedger — EMI Calculator & Task List",
+  "description": "Minimalist loan EMI calculator with validation and amortization schedule paired with a localStorage-persisted task manager and dark mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
